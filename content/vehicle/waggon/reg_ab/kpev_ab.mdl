@@ -1,14 +1,14 @@
 function data()
 return { 
 		boundingInfo = { 
-			bbMax = { 4.7539, 1.55, 4.4, },
-			bbMin = { -5.0377, -1.55, 0, },
+			bbMax = { 8.5, 3, 6.7, },
+			bbMin = { -8.5, -3, -0.0547035, },
 		},
 		collider = { 
 			params = { 
-				halfExtents = { 4.8958, 1.55, 2.2, },
+				halfExtents = { 4.8963, 1.6931, 2.20933, },
 			},
-			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.1419, 0, 2.2, 1, },
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.141837, -1.19209e-07, 2.15463, 1, },
 			type = "BOX",
 		},
 		lods = {
@@ -761,17 +761,21 @@ return {
 			},
 			emissions = { 
 				noise = { 
-					score = -1,
 					idle = -1,
 					power = -1,
+					score = -1,
 					speed = -1,
 				},
 				pollution = { 
-					score = -1,
 					idle = -1,
 					power = -1,
+					score = -1,
 					speed = -1,
 				},
+			},
+			extent = { 
+				bbMax = { 4.75447, 1.6931, 4.36396, },
+				bbMin = { -5.03814, -1.6931, -0.0547035, },
 			},
 			landVehicle = { 
 				brakeDeceleration = 0.4,
@@ -781,6 +785,28 @@ return {
 				topSpeed = 16,
 				weightEmpty = 18000,
 				weightMaxPayload = 4500,
+			},
+			lightSourceList = { 
+				lights = {
+					{ 
+						angleMax = 89,
+						angleMin = 9,
+						color = { 1, 0.926131, 0.580392, },
+						fadeOutStart = 600,
+						invertMask = false,
+						length = 5.5,
+						lightId = "",
+						mask = 32,
+						meshId = "interior",
+						mode = "LIGHT",
+						radius = 3,
+						strength = 4,
+						transf = { 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 0, 3.7, 1, },
+						type = "CYLINDRICAL",
+						visibleFrom = -1,
+						visibleTo = 800,
+					},
+				},
 			},
 			maintenance = { 
 				lifespan = 14610,
@@ -926,6 +952,7 @@ return {
 			},
 			transportVehicle = { 
 				carrier = "RAIL",
+				comfortFactor = 0.6,
 				compartments = {
 					{ 
 						loadConfigs = {
@@ -934,9 +961,9 @@ return {
 									capacity = 28,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
+										cargoClassesIncluded = { "PASSENGERS", },
 										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/passengers/passengers.cargo", },
+										cargoTypesIncluded = { },
 									},
 									loadIndicator = "",
 									seats = { },
